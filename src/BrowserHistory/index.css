@@ -1,0 +1,87 @@
+.app-container {
+  font-family: 'Roboto';
+  background-color: #f8fafc;
+  min-height: 100vh;
+  padding: 20px;
+  padding-top: 0%;
+}
+
+.search-container {
+  background-color: #3367d6;
+  padding: 16px;
+  display: flex;
+  justify-content: center;
+}
+
+.search-input {
+  width: 400px;
+  height: 35px;
+  border: none;
+  outline: none;
+  padding-left: 10px;
+  border-radius: 4px;
+  background-color: #3367d6;
+  border: 2px solid red;
+}
+
+.history-container {
+  width: 80%;
+  margin: auto;
+  margin-top: 20px;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.history-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.empty-view {
+  text-align: center;
+  color: #64748b;
+  font-size: 18px;
+  margin-top: 40px;
+}
+.history-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.time {
+  color: #64748b;
+  font-size: 14px;
+  width: 80px;
+}
+
+.logo-title-container {
+  display: flex;
+  align-items: center;
+  flex-grow: 1;
+}
+
+.logo {
+  width: 30px;
+  margin-right: 10px;
+}
+
+.title {
+  color: #475569;
+  font-size: 14px;
+  margin-right: 10px;
+}
+
+.domain {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.delete-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
